@@ -1,0 +1,15 @@
+name: otx_data_checkpoint
+config_version: 1.0
+class_name: SimpleCheckpoint
+run_name_template: "%Y%m%d-%H%M%S-otx-checkpoint"
+
+validations:
+  - batch_request:
+      runtime_parameters:
+        path: gx/uncommitted/data/otx_data.csv
+      datasource_name: otx_filesystem
+      data_connector_name: default_runtime_data_connector_name
+      data_asset_name: otx_data
+      batch_identifiers:
+        default_identifier_name: otx_batch
+    expectation_suite_name: otx_data_quality

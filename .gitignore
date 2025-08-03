@@ -1,13 +1,5 @@
-keys/
 *.json  
-*.tfstate
-*.tfstate.*
-.terraform/
-*.backup
-terraform.tfvars
-terraform.tfvars.json
 crash.log
 *.log
 __pycache__/
-spark-app/data_land_registry/*.csv
-output/*
+.env
